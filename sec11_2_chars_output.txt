@@ -1,0 +1,18 @@
+char 2
+   T =  69.5 K  window p/p0 <= 6e-03  (4 pts):  1/n = 0.130   E0 = RTn = 4.46 kJ/mol
+   T =  77.7 K  window p/p0 <= 5e-04  (5 pts):  1/n = 0.151   E0 = RTn = 4.28 kJ/mol
+   T =  90.0 K  window p/p0 <= 4e-04  (4 pts):  1/n = 0.153   E0 = RTn = 4.90 kJ/mol
+   through-origin fit of 1/n_j vs T_j: E0 = 4.57 kJ/mol;  pooled fit: E0 = 4.48 kJ/mol
+   common ceiling p/p0 <= 1e-03: E0 = 4.56, 4.16, 4.65  -> spread 12 %
+   common ceiling p/p0 <= 3e-03: E0 = 4.56, 4.13, 4.65  -> spread 13 %
+   F test (1/n proportional to T): F(2, 7) = 1.01, p = 0.41
+
+char 27
+   T =  72.2 K  window p/p0 <= 3e-02  (5 pts):  1/n = 0.136   E0 = RTn = 4.41 kJ/mol
+   T =  77.7 K  window p/p0 <= 5e-04  (6 pts):  1/n = 0.145   E0 = RTn = 4.45 kJ/mol
+   T =  90.0 K  window p/p0 <= 4e-04  (6 pts):  1/n = 0.166   E0 = RTn = 4.51 kJ/mol
+   through-origin fit of 1/n_j vs T_j: E0 = 4.47 kJ/mol;  pooled fit: E0 = 4.46 kJ/mol
+   common ceiling p/p0 <= 1e-03: E0 = 4.46, 4.45, 4.44  -> spread 0 %
+   common ceiling p/p0 <= 3e-03: E0 = 4.46, 4.42, 4.44  -> spread 1 %
+   F test (1/n proportional to T): F(2, 11) = 0.04, p = 0.96
+

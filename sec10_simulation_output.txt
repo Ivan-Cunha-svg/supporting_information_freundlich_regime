@@ -1,0 +1,13 @@
+Table 1: cumulative pass rate (%) per step; 2000 replicates per system, seed 20260724
+System                              type     Step 1  Step 2  Step 3  Step 4
+H1   Langmuir (E_b = 10 kJ/mol)   homog.      6.5     0.0     0.0     0.0
+H2   Langmuir (E_b = 15 kJ/mol)   homog.     44.0     0.0     0.0     0.0
+H3   Langmuir (E_b = 20 kJ/mol)   homog.    100.0     0.0     0.0     0.0
+H4   Hill m = 2 (cooperative)     homog.      9.7     0.0     0.0     0.0
+H5   Hill m = 3 (cooperative)     homog.      5.3     0.0     0.0     0.0
+F1   Freundlich pure exp.         heter.    100.0   100.0    95.1    89.1
+F2   Freundlich + log (gamma)     heter.    100.0   100.0    95.1    90.6
+X1   Heterog., E0 drifts w/ T     heter.    100.0   100.0    93.8     0.0
+X2   Heterog., reversed sign      heter.      0.0     0.0     0.0     0.0
+X3   Heterog., flat exponent      heter.      4.5     4.5     4.5     0.0
+Monte Carlo standard error of a pass rate p: sqrt(p(1-p)/2000), e.g. 0.7 at p = 90 %.

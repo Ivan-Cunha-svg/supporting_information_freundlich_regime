@@ -1,0 +1,19 @@
+Window scan (first k points)
+  n <= 0.165: 1/n = 0.836  E0(iso) = 2.94 +- 0.02   E0(cal) = 0.81 +- 0.39
+  n <= 0.203: 1/n = 0.830  E0(iso) = 2.95 +- 0.02   E0(cal) = 0.89 +- 0.33
+  n <= 0.244: 1/n = 0.825  E0(iso) = 2.97 +- 0.02   E0(cal) = 0.97 +- 0.28
+  n <= 0.282: 1/n = 0.820  E0(iso) = 2.99 +- 0.02   E0(cal) = 1.09 +- 0.26
+  n <= 0.319: 1/n = 0.816  E0(iso) = 3.01 +- 0.03   E0(cal) = 1.27 +- 0.23
+  n <= 0.355: 1/n = 0.812  E0(iso) = 3.02 +- 0.02   E0(cal) = 1.45 +- 0.22
+  n <= 0.385: 1/n = 0.809  E0(iso) = 3.03 +- 0.02   E0(cal) = 1.61 +- 0.20
+Henry check, slope of ln(n/P) vs ln P (5 most dilute points): -0.170 +- 0.006
+local log-log slopes: 0.849 0.828 0.809 0.789 0.771 0.758 0.769 0.756 0.763
+local dQst/dln n:     -0.67 -0.78 -1.38 -1.53 -1.76 -3.75 -5.99 -4.95 -5.16
+
+Exact exponential-tail + Langmuir fit to the isotherm: n_m = 4.95 mmol/g, P0 = 43401 Torr, beta = 0.990 (E0 = 2.48 kJ/mol); rms(ln n) = 0.0031
+  predicted Qst shape (offset matched): 23.94 22.77 22.04 21.59 21.30 21.05 20.85 20.68 20.53 20.42
+  measured  Qst:                        23.62 23.05 22.64 22.18 21.86 21.54 20.99 20.25 19.72 19.30
+  -> the model predicts a convex Qst(ln n); the data are concave.
+
+Dual-site Langmuir, free: chi2/dof = 1.94; Qst fit: 24.28 22.91 21.91 21.37 21.09 20.90 20.77 20.69 20.63 20.59
+Dual-site Langmuir, n_A = 0.5 mmol/g (Na+), Q_B = 17.6 kJ/mol (N2/silicalite): chi2/dof = 24.1

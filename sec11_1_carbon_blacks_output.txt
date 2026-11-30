@@ -1,0 +1,14 @@
+N991 (non-graphitized): 22 points, p = 1.1e-05-0.33 bar
+   minimum local slope: two-point 0.169 (at p ~ 0.024 bar); 5-point window 0.203 (at p = 0.050 bar)
+   slope of the 5 most dilute points: 0.466
+   q/p for the 6 most dilute points: 4385 2553 1887 1350 951 545
+   maximum local slope (5-point window): 0.48
+graphitized (Carbopack F): 44 points, p = 1.3e-05-0.27 bar
+   minimum local slope: two-point 0.024 (at p ~ 0.025 bar); 5-point window 0.030 (at p = 0.022 bar)
+   slope of the 5 most dilute points: 0.915
+   q/p for the 6 most dilute points: 1996 1640 1569 1679 1695 1825
+   maximum local slope (5-point window): 1.35
+
+Reading: N991 has no plateau, its local slope never falls below ~0.17-0.20 and q/p keeps growing as p is
+lowered (no Henry regime in the window).  The graphitized black completes a monolayer: slope down to ~0.02-0.03,
+q/p roughly constant at the lowest pressures (Henry-like), with a supralinear stretch (slope > 1) before the knee.

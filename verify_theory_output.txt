@@ -1,0 +1,61 @@
+1. K_F = beta M[F](-beta): closed form vs quadrature (theta / z^beta at z = 1e-8)
+   T =   250 K  beta = 0.260  step       closed 1.00000   quadrature 1.00000
+   T =   250 K  beta = 0.260  Langmuir   closed 1.12032   quadrature 1.12032
+   T =   250 K  beta = 0.260  Hill m=2   closed 1.02831   quadrature 1.02831
+   T =   250 K  beta = 0.260  Toth k=2   closed 1.27431   quadrature 1.27431
+   T =   300 K  beta = 0.312  step       closed 1.00000   quadrature 1.00000
+   T =   300 K  beta = 0.312  Langmuir   closed 1.17980   quadrature 1.17980
+   T =   300 K  beta = 0.312  Hill m=2   closed 1.04112   quadrature 1.04112
+   T =   300 K  beta = 0.312  Toth k=2   closed 1.36138   quadrature 1.36138
+   T =   400 K  beta = 0.416  step       closed 1.00000   quadrature 1.00000
+   T =   400 K  beta = 0.416  Langmuir   closed 1.35314   quadrature 1.35312
+   T =   400 K  beta = 0.416  Hill m=2   closed 1.07477   quadrature 1.07477
+   T =   400 K  beta = 0.416  Toth k=2   closed 1.58996   quadrature 1.58994
+
+2. Exact Langmuir coverage (Lerch form, Eq. 100) vs spectral integral
+   beta = 0.260  z =   1e-06  Lerch 0.03093581   integral 0.03093581
+   beta = 0.260  z =   1e-03  Lerch 0.18581668   integral 0.18581668
+   beta = 0.260  z =   1e-01  Lerch 0.58223032   integral 0.58223032
+   beta = 0.260  z =   1e+00  Lerch 0.86302367   integral 0.86302367
+   beta = 0.260  z =   1e+01  Lerch 0.98045254   integral 0.98045254
+   beta = 0.312  z =   1e-06  Lerch 0.01589077   integral 0.01589077
+   beta = 0.312  z =   1e-03  Lerch 0.13647205   integral 0.13647205
+   beta = 0.312  z =   1e-01  Lerch 0.53192011   integral 0.53192011
+   beta = 0.312  z =   1e+00  Lerch 0.84329208   integral 0.84329208
+   beta = 0.312  z =   1e+01  Lerch 0.97749377   integral 0.97749377
+   beta = 0.416  z =   1e-06  Lerch 0.00433581   integral 0.00433581
+   beta = 0.416  z =   1e-03  Lerch 0.07589109   integral 0.07589109
+   beta = 0.416  z =   1e-01  Lerch 0.45089594   integral 0.45089594
+   beta = 0.416  z =   1e+00  Lerch 0.80901989   integral 0.80901989
+   beta = 0.416  z =   1e+01  Lerch 0.97224426   integral 0.97224426
+
+3. Phi/(A E0 theta) -> E0 (Theorem 5.1); Phi = A E0 RT int_0^z theta dln z'
+   step      z = 1e-06:  Phi/(A E0 theta) = 8.0000   (E0 = 8.0)
+   step      z = 1e-03:  Phi/(A E0 theta) = 8.0000   (E0 = 8.0)
+   step      z = 1e-02:  Phi/(A E0 theta) = 8.0000   (E0 = 8.0)
+   Langmuir  z = 1e-06:  Phi/(A E0 theta) = 8.0002   (E0 = 8.0)
+   Langmuir  z = 1e-03:  Phi/(A E0 theta) = 8.0183   (E0 = 8.0)
+   Langmuir  z = 1e-02:  Phi/(A E0 theta) = 8.0899   (E0 = 8.0)
+   Hill m=2  z = 1e-06:  Phi/(A E0 theta) = 8.0000   (E0 = 8.0)
+   Hill m=2  z = 1e-03:  Phi/(A E0 theta) = 8.0000   (E0 = 8.0)
+   Hill m=2  z = 1e-02:  Phi/(A E0 theta) = 8.0005   (E0 = 8.0)
+   Toth k=2  z = 1e-06:  Phi/(A E0 theta) = 8.0001   (E0 = 8.0)
+   Toth k=2  z = 1e-03:  Phi/(A E0 theta) = 8.0158   (E0 = 8.0)
+   Toth k=2  z = 1e-02:  Phi/(A E0 theta) = 8.0781   (E0 = 8.0)
+
+4. Isosteric heat, Langmuir kernel: Qst = R T^2 (d ln z / dT)_theta (C0 independent of T)
+   theta = 1e-04:  Qst =  72.267   -E0 ln(theta) + Lambda =  72.267   dQst/dln(theta) =  -8.000
+   theta = 1e-03:  Qst =  53.846   -E0 ln(theta) + Lambda =  53.846   dQst/dln(theta) =  -8.000
+   theta = 1e-02:  Qst =  35.427   -E0 ln(theta) + Lambda =  35.426   dQst/dln(theta) =  -7.998
+
+5. Myers/Everett integral quantities (per site: phi = Phi/(A E0)), Langmuir kernel, T = 300 K
+   z = 1e-05, theta = 3.257e-02
+      T dPhi/dT - Phi = -33.9823 per mol   -int Qst dtheta / theta = -33.9823   (exact identity)
+      g = -Phi/n = -8.0008  (-E0 = -8.0)
+      h = -33.9823   -E0 - Qst = -33.9903
+      T s = h - g = -25.9815   -Qst = -25.9903
+   z = 1e-03, theta = 1.365e-01
+      T dPhi/dT - Phi = -22.5775 per mol   -int Qst dtheta / theta = -22.5775   (exact identity)
+      g = -Phi/n = -8.0183  (-E0 = -8.0)
+      h = -22.5775   -E0 - Qst = -22.6850
+      T s = h - g = -14.5593   -Qst = -14.6850

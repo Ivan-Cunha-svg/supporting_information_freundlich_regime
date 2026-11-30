@@ -1,0 +1,40 @@
+Dunne et al. (1996), all 20 tables (17 adsorbate/adsorbent pairs), window n <= 0.68 mmol/g
+Table system                   T/C  pts            1/n     R2       E0(iso)       E0(cal)     R2
+    4 CO2/NaX                 32.8    3  0.766+-0.013  1.000   3.32+-0.05            --
+    5 CO2/NaX                 31.4    2  (fewer than 3 points in the window)            --
+    6 C2H6/NaX                32.4    3  0.990+-0.001  1.000   2.57+-0.00  -0.09+-0.15  0.262
+    7 O2/NaX                  33.2    7  1.002+-0.017  0.999   2.54+-0.04  -0.36+-1.24  0.020
+    8 N2/NaX                  32.5   10  0.983+-0.008  1.000   2.58+-0.02   0.44+-0.26  0.258
+    9 SF6/NaX                 31.6    4  0.933+-0.015  0.999   2.72+-0.05  -0.67+-0.07  0.989
+   10 CH4/NaX                 31.3   10  0.981+-0.005  1.000   2.58+-0.01  -0.22+-0.10  0.393
+   11 Ar/NaX                  31.0    8  0.985+-0.006  1.000   2.57+-0.02  -0.43+-0.35  0.201
+   12 CO2/Na-ZSM-5            24.1    9  0.487+-0.017  0.991   5.07+-0.18   5.10+-0.41  0.959
+   13 C2H6/Na-ZSM-5           22.6    7  0.759+-0.015  0.998   3.24+-0.07   1.37+-0.17  0.955
+   14 C2H6/Na-ZSM-5           24.1    7  0.760+-0.016  0.998   3.25+-0.07   1.29+-0.09  0.980
+   15 SF6/Na-ZSM-5            22.2    7  0.694+-0.014  0.998   3.54+-0.07   0.95+-0.35  0.592
+   16 CH4/Na-ZSM-5            23.3   10  0.794+-0.012  0.998   3.10+-0.05   1.57+-0.15  0.932
+   17 N2/Na-ZSM-5             21.9   10  0.809+-0.007  0.999   3.03+-0.02   1.61+-0.26  0.826
+   18 Ar/Na-ZSM-5             23.2    9  0.958+-0.003  1.000   2.57+-0.01   0.59+-0.18  0.610
+   19 CO2/H-ZSM-5             23.9    7  0.722+-0.016  0.998   3.42+-0.07   3.00+-0.13  0.993
+   20 CO2/H-ZSM-5             22.5    8  0.733+-0.015  0.997   3.35+-0.07   2.71+-0.23  0.960
+   21 C2H6/H-ZSM-5            21.3    8  0.837+-0.017  0.998   2.92+-0.06   0.50+-0.10  0.828
+   22 SF6/H-ZSM-5             21.7    7  0.793+-0.024  0.996   3.09+-0.09  -0.19+-0.22  0.128
+   23 N2/H-ZSM-5              21.3    8  0.919+-0.002  1.000   2.66+-0.00   1.35+-0.38  0.718
+
+Groups of Table 3:
+  Henry regime                 1/n 0.958-1.002   E0(iso) 2.54-2.58   E0(cal) -0.43 to +0.59
+  Flat/small heat << E0(iso)   1/n 0.694-0.933   E0(iso) 2.66-3.54   E0(cal) -0.67 to +1.61
+
+Window dependence (ceiling of the coverage window):
+  CO2/Na-ZSM-5 24.1 C, n <= 0.68: E0(iso) = 5.07, E0(cal) = 5.10 +- 0.41  (difference -1 %, 9 heat points)
+  CO2/Na-ZSM-5 24.1 C, n <= 0.40: E0(iso) = 4.71, E0(cal) = 4.33 +- 0.43  (difference +9 %, 6 heat points)
+  CO2/Na-ZSM-5 24.1 C, n <= 0.31: E0(iso) = 4.37, E0(cal) = 3.49 +- 0.12  (difference +25 %, 4 heat points)
+  CO2/H-ZSM-5 23.9 C, n <= 0.68: E0(iso) = 3.42, E0(cal) = 3.00 +- 0.13  (difference +14 %, 7 heat points)
+  CO2/H-ZSM-5 23.9 C, n <= 0.40: E0(iso) = 3.24, E0(cal) = 3.06 +- 0.27  (difference +6 %, 4 heat points)
+  CO2/H-ZSM-5 23.9 C, n <= 0.31: E0(iso) = 3.17, E0(cal) = 3.24 +- 0.42  (difference -2 %, 3 heat points)
+  CO2/H-ZSM-5 22.5 C, n <= 0.68: E0(iso) = 3.35, E0(cal) = 2.71 +- 0.23  (difference +24 %, 8 heat points)
+  CO2/H-ZSM-5 22.5 C, n <= 0.40: E0(iso) = 3.16, E0(cal) = 2.80 +- 0.50  (difference +13 %, 5 heat points)
+  CO2/H-ZSM-5 22.5 C, n <= 0.31: E0(iso) = 3.16, E0(cal) = 2.80 +- 0.50  (difference +13 %, 5 heat points)
+  N2/Na-ZSM-5 21.9 C, n <= 0.68: E0(iso) = 3.03, E0(cal) = 1.61 +- 0.26  (difference +89 %, 10 heat points)
+  N2/Na-ZSM-5 21.9 C, n <= 0.40: E0(iso) = 3.03, E0(cal) = 1.61 +- 0.26  (difference +89 %, 10 heat points)
+  N2/Na-ZSM-5 21.9 C, n <= 0.31: E0(iso) = 2.99, E0(cal) = 1.09 +- 0.14  (difference +174 %, 7 heat points)
