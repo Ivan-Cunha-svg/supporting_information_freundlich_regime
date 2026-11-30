@@ -13,10 +13,9 @@ Requirements: Python ≥ 3.10, numpy, scipy, matplotlib, mpmath. Run each script
 | `nist_carbon_blacks.py`, `sec11_1_carbon_blacks.py` | Section 11.1, Table 5 (first two rows) | N₂ at 77 K on carbon black EC N991 and on graphitized carbon black, from NIST ISODB. Computes the local log-log slope with two estimators and the Henry test q/p. | ~2 s |
 | `sec11_2_chars.py` | Section 11.2, Table 2, Figure 2 | N₂ on bone chars: 1/n in the authors' windows, E₀ = RTn, spread of E₀ at common ceilings, and the F test of 1/n ∝ T. | ~2 s |
 | `dunne_data.py` | Section 11.3 | Tables 4–23 of Dunne et al. (1996, Part 2), transcribed. | — |
-| `sec11_3_dunne_screening.py` | Section 11.3–11.4, Tables 3–4, Figure 3 | Single-temperature screening of the 20 data sets (17 systems), the window dependence, and CO₂/H-ZSM-5. | ~2 s |
+| `sec11_3_dunne_screening.py`,`fig_hzsm5_standalone.py` (figure in the paper) | Section 11.3–11.4, Tables 3–4, Figure 3 | Single-temperature screening of the 20 data sets (17 systems), the window dependence, and CO₂/H-ZSM-5. | ~2 s |
 | `sec11_3_N2_NaZSM5.py` | Section 11.3 (complement) | N₂/Na-ZSM-5: a near-perfect power law that calorimetry rejects. Includes the exact-model and dual-site checks. | ~1 min |
 | `sec11_5_paclitaxel.py` | Section 11.5 | Refit of Kim & Kim (2019): 1/n decreases with T, and the data are far from the dilute window. | <1 s |
-| `graphical_abstract/figA.py`, `figB.py` | TOC graphic, summary figure | Graphical abstract and a 4:5 summary figure. | ~3 s |
 
 ## What each script reproduces
 
